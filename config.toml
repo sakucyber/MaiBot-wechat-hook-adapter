@@ -1,0 +1,24 @@
+[plugin]
+enabled = false
+config_version = "1.0.0"
+
+[wechat_server]
+host = "127.0.0.1"
+port = 30001
+action_timeout_sec = 10.0
+reconnect_delay_sec = 5.0
+
+[robot]
+robot_id = ""
+robot_nickname = ""
+
+[chat]
+enable_chat_list_filter = false
+group_list_type = "whitelist"
+group_list = []
+private_list_type = "whitelist"
+private_list = []
+ban_user_id = []
+
+[filters]
+ignore_self_message = true

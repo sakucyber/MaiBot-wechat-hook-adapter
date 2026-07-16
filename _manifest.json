@@ -1,0 +1,36 @@
+{
+  "manifest_version": 2,
+  "id": "com.wechat-hook-adapter",
+  "version": "1.0.0",
+  "name": "WeChat-Hook 适配器",
+  "description": "基于 WeChat-Hook 的 PC 微信消息网关适配器，通过 HTTP API 实现微信收发消息。",
+  "author": {
+    "name": "MaiBot Community",
+    "url": "https://github.com/MaiM-with-u/MaiBot"
+  },
+  "license": "MIT",
+  "urls": {
+    "repository": "https://github.com/MaiM-with-u/MaiBot",
+    "homepage": "https://github.com/aixed/WeChat-Hook"
+  },
+  "host_application": {
+    "min_version": "1.0.0",
+    "max_version": "1.99.99"
+  },
+  "sdk": {
+    "min_version": "2.0.0",
+    "max_version": "2.99.99"
+  },
+  "dependencies": [],
+  "capabilities": ["send_message"],
+  "plugin_type": "adapter",
+  "display": {
+    "icon": {
+      "type": "lucide",
+      "value": "message-circle"
+    }
+  },
+  "i18n": {
+    "default_locale": "zh-CN"
+  }
+}
